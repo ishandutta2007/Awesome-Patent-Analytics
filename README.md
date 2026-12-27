@@ -44,6 +44,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[Cipher](https://cipher.ai/)** | AI-powered patent analytics platform emphasizing technology landscaping, competitive intelligence, and actionable insights for R&D and strategy teams. | Custom (Enterprise Volume-based) | Demo only (No free trial) | Acquired by LexisNexis |
 | **[Gridlogics (PatSeer / Patent iNSIGHT Pro)](https://www.gridlogics.com/)** | Patent search and analytics suite focused on landscape analysis, competitive intelligence, and customizable reporting for IP professionals. | Custom (Est. ~$900/user/quarter) | 14-day Free Trial | Small/Mid (Private) |
 | **[Ambercite](https://www.ambercite.com/)** | Citation-network and AI-driven patent analytics specialized in discovering hidden prior art and ranking patents by network relevance. | Custom Subscription based on size | 21-day or 20 searches limit Trial | Small (Private) |
+| **[IPtorch](https://iptorch.com/)** | Mechanical patent prior-art search and element-by-element claim charts across US grants (1976+) and EP publications (Dec 1978+) with verbatim quoted passages and free MCP (`https://iptorch.com/mcp/open`). | Bootstrapped | Yes ($30 promo credit, free text search & MCP) | $0.60-$22+/run |
 
 
 
